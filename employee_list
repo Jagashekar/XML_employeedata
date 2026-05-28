@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<employees>
+  <employee id="101">
+    <firstname>John</firstname>
+    <lastname>Doe</lastname>
+    <department>Engineering</department>
+    <designation>Software Architect</designation>
+    <email>j.doe@example.com</email>
+    <salary currency="USD">95000</salary>
+    <hire_date>2022-03-15</hire_date>
+  </employee>
+  <employee id="102">
+    <firstname>Jane</firstname>
+    <lastname>Smith</lastname>
+    <department>Marketing</department>
+    <designation>Content Strategist</designation>
+    <email>jane.smith@example.com</email>
+    <salary currency="USD">72000</salary>
+    <hire_date>2021-11-10</hire_date>
+  </employee>
+</employees>
